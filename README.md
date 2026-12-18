@@ -7,7 +7,7 @@ Here is how the workflow is structured:
 
 1. Regional-Residual Decoupling Constrained by Aeromagnetics
 
-The standalone Python script for regional trend fitting and residual extraction is available in regional_detrending.ipynb
+The complete end-to-end Python workflow (daily IGRF removal, 20x20 km aeromagnetic regional detrending, TreeMesh SimPEG Sparse IRLS 3D inversion, interactive QA/QC dashboard, and ParaView/Leapfrog VTU export) is available in [simpeg_3d_magnetic_inversion_workflow.py](simpeg_3d_magnetic_inversion_workflow.py).
 
 <img width="1395" height="1000" alt="image" src="https://github.com/user-attachments/assets/5baabbb6-5dc7-4909-8441-8fe56126f14e" />
 
